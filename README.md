@@ -1,5 +1,5 @@
-#🌊 DeepTech ROV Main Board | STM32 Black Pill
-This repository contains the hardware design files for the DeepTech ROV Main Board, a robust interface shield designed for the STM32 Black Pill. This board acts as the central nervous system for underwater ROVs, managing thruster signals, sensor data, and robotic manipulation.
+#🌊 DeepTech AUV Main Board | STM32 Black Pill
+This repository contains the hardware design files for the DeepTech AUV Main Board, a robust interface shield designed for the STM32 Black Pill. This board acts as the central nervous system for underwater AUVs, managing thruster signals, sensor data, and robotic manipulation.
 
 #🧩 Hardware Features
 -🔌 Power & Logic Indicators
